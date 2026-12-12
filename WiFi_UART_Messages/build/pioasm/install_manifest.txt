@@ -1,0 +1,5 @@
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm-install/pioasm/pioasm
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm-install/pioasm/pioasmTargets.cmake
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm-install/pioasm/pioasmConfig.cmake
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm-install/pioasm/pioasmConfigVersion.cmake

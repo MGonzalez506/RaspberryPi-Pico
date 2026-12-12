@@ -1,0 +1,7 @@
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/pioasm.dir
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/edit_cache.dir
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/rebuild_cache.dir
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/list_install_components.dir
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/install.dir
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/install/local.dir
+/Users/mg506/Documents/GitHub/RaspberryPi-Pico/WiFi_UART_Messages/build/pioasm/CMakeFiles/install/strip.dir
